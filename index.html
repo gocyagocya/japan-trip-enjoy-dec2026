@@ -51,7 +51,7 @@ function esc(s) {
     return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c];
   });
 }
-renderBars("theme-bars", S.A_themes.map(function(x){ return [x[0], x[1], x[1] + "件"]; }), S.A_themes[0][1]);
+renderBars("theme-bars", S.A_general.themes.map(function(x){ return [x[0], x[1], x[1] + "件"]; }), S.A_general.themes[0][1]);
 renderBars("city-bars", S.all_cities.map(function(x){ return [x[0], x[1], x[1] + "件"]; }), S.all_cities[0][1], "teal");
 renderBars("lang-bars", S.all_langs.map(function(x){ return [x[0], x[1], x[1] + "件"]; }), S.all_langs[0][1]);
 
